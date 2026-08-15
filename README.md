@@ -98,7 +98,7 @@
 <!-- ░░ CRÉDITO ░░ -->
 <div align="center">
 
-<sub>🤖 <b>NOVA</b> desarrollado POR <a href="https://claude.com/claude-code"><b>Claude Code</b></a> (Anthropic) Idea/creatividad mia </sub>
+<sub>🤖 <b>NOVA</b> desarrollado por <a href="https://claude.com/claude-code"><b>Claude Code</b></a> (Anthropic) Idea/creatividad mia </sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:7AA2F7&height=120&section=footer" alt="footer" />
 
