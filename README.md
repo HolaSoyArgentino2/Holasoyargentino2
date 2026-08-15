@@ -4,15 +4,17 @@
      "HolaSoyArgentino2" para que GitHub lo muestre en tu perfil.
 ════════════════════════════════════════════════════════════════════ -->
 
+<!-- ░░ CABECERA ANIMADA (ola con degradado) ░░ -->
 <div align="center">
 
-<!-- Cabecera animada (SVG de texto que se "escribe" solo — NO es JavaScript, funciona en GitHub) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=680&height=60&lines=Hola,+bienvenido+a+mi+perfil;Creador+de+NOVA+-+asistente+de+voz+con+IA;Dev+argentino+-+Python+%2B+Cloudflare" alt="typing banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:8A2BE2&height=200&section=header&text=HolaSoyArgentino2&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Creador%20de%20NOVA%20%C2%B7%20Dev%20argentino%20%F0%9F%87%A6%F0%9F%87%B7&descSize=18&descAlignY=56" alt="header" />
+
+<!-- Texto que se escribe solo (SVG animado, NO es JavaScript) -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=680&height=55&lines=Construyendo+NOVA%2C+asistente+de+voz+con+IA;Python+%2B+JavaScript+%2B+Cloudflare;Aprendiendo+algo+nuevo+en+cada+commit" alt="typing" />
 
 <br/>
 
-<!-- Contador de visitas -->
-<img src="https://komarev.com/ghpvc/?username=HolaSoyArgentino2&label=Visitas&color=7aa2f7&style=flat-square" alt="visitas" />
+<img src="https://komarev.com/ghpvc/?username=HolaSoyArgentino2&label=Visitas&color=7aa2f7&style=for-the-badge" alt="visitas" />
 
 </div>
 
@@ -81,14 +83,23 @@
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=HolaSoyArgentino2&theme=tokyonight&hide_border=true" alt="streak" />
+<!-- Racha: dominio NUEVO (demolab). El viejo de herokuapp ya no existe. -->
+<img src="https://streak-stats.demolab.com/?user=HolaSoyArgentino2&theme=tokyonight&hide_border=true" alt="streak" />
+
+<br/>
+
+<!-- Gráfico de actividad animado -->
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HolaSoyArgentino2&theme=tokyo-night&hide_border=true&area=true&color=7AA2F7&line=8A2BE2&point=ffffff" alt="activity graph" />
 
 </div>
 
 ---
 
+<!-- ░░ CRÉDITO ░░ -->
 <div align="center">
 
-<sub>✨ README diseñado con 🤖 <a href="https://claude.com/claude-code"><b>Claude Code</b></a> ✨</sub>
+<sub>🤖 <b>NOVA</b> desarrollado con la ayuda de <a href="https://claude.com/claude-code"><b>Claude Code</b></a> (Anthropic)</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:7AA2F7&height=120&section=footer" alt="footer" />
 
 </div>
