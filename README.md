@@ -27,7 +27,7 @@
 - 🧰 Me muevo entre **Python** (la app), **JavaScript** + **Cloudflare Workers** (el backend) y **web** (la landing).
 - 🌱 Aprendiendo en cada commit: IA, voz, pagos, seguridad y despliegue.
 - 📫 Contacto: **holasoyargentino2@gmail.com**
-- 🌐 WEB DE NOVA: https://nova-hud.pages.dev/
+- 🌐 [NOVA, asistente de voz para Windows](https://nova-hud.pages.dev/)
 ---
 
 ## 🚀 Proyecto estrella — NOVA
